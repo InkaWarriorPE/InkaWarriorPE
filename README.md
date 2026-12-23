@@ -1,16 +1,32 @@
-## Hi there 👋
 
-<!--
-**InkaWarriorPE/InkaWarriorPE** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <img src="./banner.jpg" alt="InkaWarriorPE" width="100%" />
+</p>
 
-Here are some ideas to get you started:
+<p align="center">
+  <strong>Web Development · Automation · Open Source</strong>
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About me
+
+I'm an independent developer exploring web technologies, automation, and open-source projects. My goal is to build useful, reliable digital solutions while continuously improving my skills.
+
+## Areas of exploration
+
+| Development | Infrastructure |
+| :--- | :--- |
+| HTML · CSS · JavaScript | Git · GitHub |
+| Python · APIs | Linux · Docker |
+| Full-stack web development | Deployment · Automation |
+
+## Project roadmap
+
+- Web applications and personal portfolio
+- Automation tools and API integrations
+- Open-source experiments and utilities
+
+Explore my [repositories](https://github.com/InkaWarriorPE?tab=repositories) for new projects as they are published.
+
+---
+
+<p align="center"><em>Rooted in heritage. Driven by curiosity. Built with purpose.</em></p>
