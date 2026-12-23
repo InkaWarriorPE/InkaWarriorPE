@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/InkaWarriorPE/InkaWarriorPE/main/banner.jpg" alt="InkaWarriorPE" width="100%" />
+  <img src="[https://raw.githubusercontent.com/InkaWarriorPE/InkaWarriorPE/main/banner.jpg](https://github.com/InkaWarriorPE/InkaWarriorPE/blob/main/Obsidian%20Inca%20Warrior%20GitHub%20Banner.png)" alt="InkaWarriorPE" width="100%" />
 </p>
 
 <p align="center">
